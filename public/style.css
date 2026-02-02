@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; text-align: center; padding: 50px; }
+nav { background: #f4f4f4; padding: 15px; margin-bottom: 20px; }
+nav a { margin: 0 15px; text-decoration: none; color: #532D24; font-weight: bold; }
+nav a:hover { color: red; }
